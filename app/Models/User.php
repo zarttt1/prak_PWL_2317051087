@@ -47,4 +47,10 @@ class User extends Authenticatable
     {
         return $this->belongsTo(kelas::class);
     }
+    public function getUser()
+    {
+        return $this->join('kelas', 'kelas.id', '=', 'users.kelas_id')
+            ->select('users.*', 'kelas.nama_kelas')
+            ->get();
+    }
 }

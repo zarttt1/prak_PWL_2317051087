@@ -5,13 +5,13 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-class kelas extends Model
+class Kelas extends Model
 {
     use HasFactory;
-    protected $table = 'kelas';
+    protected $table = 'Kelas';
     protected $fillable = ['nama_kelas'];
-    public function users()
+    public function getKelas()
     {
-        return $this->hasMany(User::class);
+        return $this->all();
     }
 }
