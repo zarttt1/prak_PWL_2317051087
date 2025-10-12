@@ -42,4 +42,15 @@ class User extends Authenticatable
         'email_verified_at' => 'datetime',
         'password' => 'hashed',
     ];
+
+    public function kelas()
+    {
+        return $this->belongsTo(kelas::class);
+    }
+    public function getUser()
+    {
+        return $this->join('kelas', 'kelas.id', '=', 'users.kelas_id')
+            ->select('users.*', 'kelas.nama_kelas')
+            ->get();
+    }
 }
