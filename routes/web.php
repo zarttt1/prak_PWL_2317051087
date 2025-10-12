@@ -3,17 +3,9 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\UserController;
+use App\Http\Controllers\MataKuliahController;
 
-/*
-|--------------------------------------------------------------------------
-| Web Routes
-|--------------------------------------------------------------------------
-|
-| Here is where you can register web routes for your application. These
-| routes are loaded by the RouteServiceProvider and all of them will
-| be assigned to the "web" middleware group. Make something great!
-|
-*/
-Route::get('/profile', [UserController::class, 'index']);
-Route::get('/profile/create', [UserController::class, 'create'])->name('user.create');
-Route::post('/profile', [UserController::class, 'store'])->name('user.store');
+
+Route::get('/mata-kuliah', [MataKuliahController::class, 'index']);
+Route::get('/mata-kuliah/create', [MataKuliahController::class, 'create'])->name('mata-kuliah.create');
+Route::post('/mata-kuliah', [MataKuliahController::class, 'store'])->name('mata-kuliah.store');
