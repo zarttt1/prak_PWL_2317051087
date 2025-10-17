@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layout.app')
 @section('content')
     <div class="form-container">
         <h1>Buat Mata Kuliah Baru</h1>
